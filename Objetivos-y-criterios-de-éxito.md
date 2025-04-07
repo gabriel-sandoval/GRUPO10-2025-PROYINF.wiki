@@ -1,1 +1,3 @@
-...............
+Este proyecto busca crear una plataforma amigable y accesible en distintos navegadores, que aumente el acceso del estudiantado a ensayos PAES y facilite a los docentes tanto el seguimiento del progreso de sus alumnos, como la creación de más exámenes que ellos puedan rendir. De esta forma, se planea mejorar el rendimiento de los alumnos y proporcionar un acercamiento al nivel de dificultad que deberán enfrentar, además de optimizar el manejo de pruebas por parte de los profesores.
+
+Para la evaluación final del proyecto se tomará en cuenta la cantidad de estudiantes que utilicen la plataforma y completen ensayos, el nivel de satisfacción que presenten los usuarios a través de encuestas, y la reducción del tiempo que le dediquen los docentes a la generación de ensayos nuevos para ofrecer a sus alumnos, mediante comparaciones antes y después de utilizar la plataforma.
