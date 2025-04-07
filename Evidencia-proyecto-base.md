@@ -13,5 +13,8 @@ Analizamos quiénes interactuarán con el programa y cómo lo harán. El program
 El cliente mencionó las herramientas que se integrarán en el sistema. Una de ellas es Google Workspace, que se utilizará para la autenticación de usuarios, permitiendo el inicio de sesión a través de sus cuentas de Google. Además, se integrará Google Cloud, que se encargará de la gestión y análisis de datos relacionados con el rendimiento de los estudiantes. El programa extraerá estos datos para su posterior procesamiento y análisis. Finalmente, se incluirá un visualizador de reportes, que recibirá las estadísticas generadas por el programa y las presentará de manera clara y comprensible para los usuarios.
 
 ### Modelo de dominio
+Dejamos de lado los elementos de software para enfocarnos en la creación de clases basadas en elementos del "mundo real". Dentro de los roles identificados se encuentran los estudiantes, el docente y el visualizador de reportes. En cuanto a objetos tangibles, observamos que tanto estudiantes como docentes utilizan un dispositivo electrónico para la realización o gestión de ensayos, por lo que concluimos que el ensayo también puede considerarse un objeto dentro de este contexto. Finalmente, como organización, se identifica el colegio al que pertenecen los roles antes mencionados.
+
+En cuanto a sus asociaciones un colegio tiene uno o muchos de los roles ya mencionados. Cada alumnos y profesores tienen un dispositivo electrónico desde el cual acceden a muchos ensayos. Finalmente el visualizador revisa los ensayos.
 
 ## Dificultades
