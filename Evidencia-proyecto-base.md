@@ -18,8 +18,8 @@ Dejamos de lado los elementos de software para enfocarnos en la creación de cla
 En cuanto a sus asociaciones un colegio tiene uno o muchos de los roles ya mencionados. Cada alumnos y profesores tienen un dispositivo electrónico desde el cual acceden a muchos ensayos. Finalmente el visualizador revisa los ensayos.
 
 ## Dificultades
-###Mala inicialización de repositorio
+### Mala inicialización de repositorio
 Al momento de crear el repositorio, seleccionamos ciertas opciones de configuración que, sin darnos cuenta, impedían la habilitación de la wiki, una funcionalidad fundamental para el desarrollo del hito. Debido a esto, fue necesario investigar entre las configuraciones del repositorio para identificar cuál era la opción que bloqueaba el uso de la wiki y corregirla a tiempo.
 
-###Asignacion del tag
+### Asignación del tag
 A través de la web de GitHub no se nos ofrecía la opción para asignar la etiqueta correspondiente al hito, por lo que investigamos cómo hacerlo y descubrimos que es posible realizar esta acción desde la terminal de Ubuntu, utilizando una serie de comandos relacionados con la conexión al repositorio, permisos especiales, asignación de la etiqueta (tag), entre otros. 
