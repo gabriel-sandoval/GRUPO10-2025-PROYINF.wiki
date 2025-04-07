@@ -8,6 +8,9 @@ En base a esta problemática, se definió los objetivos del proyecto, enfocados 
 Para determinar si el proyecto cumple con lo propuesto, se establecieron criterios de éxito claros y medibles. Estos consideran tanto el uso de la plataforma por parte del estudiantado como su nivel de satisfacción, además de una comparación del tiempo que los docentes dedican a la creación de ensayos antes y después de usar la herramienta. Estos indicadores nos permitirá evaluar el verdadero impacto de la plataforma en el contexto educativo.
 
 ### Actores relevantes y diagrama de contexto
+Analizamos quiénes interactuarán con el programa y cómo lo harán. El programa está principalmente diseñado para estudiantes y docentes, por lo que estos son los actores principales que hemos identificado. Los estudiantes interactuarán con el sistema realizando ensayos, y el programa les devolverá los resultados obtenidos. Por su parte, los docentes podrán gestionar las preguntas y los ensayos, mientras que el programa les proporcionará los resultados de sus estudiantes.
+
+El cliente mencionó las herramientas que se integrarán en el sistema. Una de ellas es Google Workspace, que se utilizará para la autenticación de usuarios, permitiendo el inicio de sesión a través de sus cuentas de Google. Además, se integrará Google Cloud, que se encargará de la gestión y análisis de datos relacionados con el rendimiento de los estudiantes. El programa extraerá estos datos para su posterior procesamiento y análisis. Finalmente, se incluirá un visualizador de reportes, que recibirá las estadísticas generadas por el programa y las presentará de manera clara y comprensible para los usuarios.
 
 ### Modelo de dominio
 
