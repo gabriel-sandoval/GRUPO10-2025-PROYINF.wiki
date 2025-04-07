@@ -1,3 +1,12 @@
-En esta sección se vera el proceso para la realización del primer hito.
+En esta sección se vera el proceso para la realización del primer hito junto a sus dificultades.
 
 ## Reunión con el cliente
+Tuvimos una reunión con el cliente en la cual nos comento la idea que tenia del software, como parte de su funcionamiento y propósito, aparte de dar ciertas condiciones las cuales se deben cumplir como:
+* condicion1
+* condicion2
+
+Brindándonos la información necesaria para la realización del hito.
+
+## Actores relevantes y diagrama de contexto
+
+## 
