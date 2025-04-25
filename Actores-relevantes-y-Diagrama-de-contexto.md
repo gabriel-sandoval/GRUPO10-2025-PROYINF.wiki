@@ -1,2 +1,8 @@
 Aquí va el diagrama de contexto junto a los actores relevantes:
-![Imagen de WhatsApp 2025-04-05 a las 22 46 54_4c36feb7](https://github.com/user-attachments/assets/2cc5d074-7a9f-495d-891d-97cde873af40)
+![Captura de pantalla 2025-04-25 193141](https://github.com/user-attachments/assets/fa545ae1-f8f5-41e4-b52d-4bbd13218fe8)
+
+Actores relevantes:
+
+-Estudiantes: Son las personas que utilizaran el software para resolver ensayos y ver su puntaje y los resultados obtenidos
+
+-Profesores: Personas con la capacidad para crear ensayos, agregar preguntas a la base de datos y poder revisar el promedio obtenido y los resultados de todos los ensayos de su curso.
