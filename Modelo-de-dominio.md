@@ -1,4 +1,4 @@
 Se genero el siguiente modelo de dominio:
 
-![image](https://github.com/user-attachments/assets/cb26bcc3-52b5-4c43-9228-0ec7fa0c0430)
+![image](https://github.com/user-attachments/assets/428adb45-8343-4864-bf01-79b05f381d7a)
 
