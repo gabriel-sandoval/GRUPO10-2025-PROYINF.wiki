@@ -7,4 +7,4 @@ Actores relevantes:
 
 -Profesores: Personas con la capacidad para crear ensayos, agregar preguntas a la base de datos y poder revisar el promedio obtenido y los resultados de todos los ensayos de su curso.
 
-***No consideramos un actor relevante el visualizador de reportes, ya que no es realmente un usuario de la plataforma.
+*** No consideramos un actor relevante el visualizador de reportes, ya que no es realmente un usuario de la plataforma.
