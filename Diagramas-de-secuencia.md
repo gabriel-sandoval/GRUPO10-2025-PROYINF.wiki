@@ -4,4 +4,4 @@ En base a las historias de usuario se generaron los siguientes diagramas de secu
 ### Visualización resultados para la retroalimentación
 ![image](https://github.com/user-attachments/assets/15c86f32-b7c2-42a6-abbb-1a4ba3daa588)
 ### Análisis de resultados del ensayo por curso
-![image](https://github.com/user-attachments/assets/0b5055db-2c2e-4770-a61d-a9d861413d91)
+![image](https://github.com/user-attachments/assets/687b42c3-ad07-4405-8f6e-f864efc55f8f)
