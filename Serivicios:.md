@@ -153,10 +153,10 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
 - Escenario de uso: Acceso al sistema para utilizar funcionalidades según el tipo de usuario.
 
 ======================================================
-6. PREGUNTAS
+5. PREGUNTAS
 ======================================================
 
-6.1 Crear pregunta con opciones
+5.1 Crear pregunta con opciones
 - Método: POST
 - Ruta: /preguntas
 - Descripción: Permite que un profesor cree una nueva pregunta de alternativa con 4 opciones, especificando dificultad y materia.
