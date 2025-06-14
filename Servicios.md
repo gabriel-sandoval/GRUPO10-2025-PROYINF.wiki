@@ -15,25 +15,25 @@ Hemos desarrollado un sistema académico local en Express.js con las siguientes 
 ### Integración de las APIs Solicitadas
 
 ### Google Cloud
-Nos permitiría migrar el sistema local a la nube, de manera que pueda soportar miles de usuarios simultáneamente.
+Nos permitiría migrar el sistema local a la nube para soportar miles de usuarios simultáneos, sin limitaciones de infraestructura.
 - Cambiar mi base de datos local por **Cloud SQL**.
 - Usar **Cloud Storage** para archivos de cursos.
 - Implementar **OAuth 2.0** para login más seguro.
 
 ### Google Workspace
-Nos permitiría conectar con herramientas de Google que la gente ya usa, para que los usuarios trabajen con herramientas familiares.
+Nos permitiría integrar herramientas familiares de Google, para que los usuarios trabajen en un entorno conocido.
 - **Gmail API**: Enviar notificaciones automáticas cuando se crean ensayos o vencen plazos
 - **Google Calendar API**: Crear eventos automáticos para fechas de ensayos
 - **Google Drive API**: Permitir que profesores compartan materiales y alumnos entreguen tareas
 
 ### ChromeOS Management
-Nos permitiría controlar dispositivos durante evaluaciones, evitando trampas.
+Nos permitiría controlar dispositivos durante evaluaciones, bloqueando aplicaciones y/o sitios no autorizados para evitar trampas.
 - Cuando un alumno inicia un ensayo, bloquear sitios web no académicos
 - Prevenir capturas de pantalla durante exámenes
 - Detectar si el estudiante cambia de ventana
 
 ### Cisco Meraki
-Nos permitiría controlar el acceso a internet durante ensayos, obteniendo control total del entorno de evaluación.
+Nos permitiría gestionar el acceso a internet durante ensayos, creando un entorno de evaluación totalmente controlado.
 - Bloquear redes sociales y sitios de mensajería durante exámenes
 - Limitar ancho de banda solo a recursos educativos
 - Generar reportes de uso de red
