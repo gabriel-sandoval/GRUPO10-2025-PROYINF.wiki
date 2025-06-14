@@ -1,15 +1,12 @@
-======================================================
-SERVICIOS DE LA API
+# SERVICIOS DE LA API
 Sistema de Gestión Académica
-======================================================
 
 Este documento describe los servicios disponibles en la API desarrollada con Express.js. Cada servicio se detalla con su método HTTP, ruta, datos de entrada y respuesta esperada. Además, se indica el contexto o escenario de uso dentro del prototipo.
 
-======================================================
-1. PROFESORES
-======================================================
+## 1. PROFESORES
 
-1.1 Crear Profesor
+
+### 1.1 Crear Profesor
 - Método: POST
 - Ruta: /profesores
 - Descripción: Registra un nuevo profesor en el sistema.
@@ -27,7 +24,7 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   }
 - Escenario de uso: El administrador ingresa un nuevo profesor desde la interfaz del sistema.
 
-1.2 Listar Profesores
+### 1.2 Listar Profesores
 - Método: GET
 - Ruta: /profesores
 - Descripción: Obtiene la lista de todos los profesores registrados.
@@ -42,11 +39,9 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   ]
 - Escenario de uso: Carga dinámica para seleccionar un profesor al crear cursos.
 
-======================================================
-2. CURSOS
-======================================================
+## 2. CURSOS
 
-2.1 Crear Curso
+### 2.1 Crear Curso
 - Método: POST
 - Ruta: /cursos
 - Descripción: Registra un nuevo curso y lo asocia a un profesor.
@@ -63,7 +58,7 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   }
 - Escenario de uso: Un administrador crea cursos desde el panel de gestión.
 
-2.2 Listar Cursos
+### 2.2 Listar Cursos
 - Método: GET
 - Ruta: /cursos
 - Descripción: Lista todos los cursos con el nombre del profesor asignado.
@@ -78,11 +73,9 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   ]
 - Escenario de uso: Muestra el listado de cursos en la vista de administración o alumno.
 
-======================================================
-3. ALUMNOS
-======================================================
+## 3. ALUMNOS
 
-3.1 Matricular Alumno
+### 3.1 Matricular Alumno
 - Método: POST
 - Ruta: /alumnos
 - Descripción: Registra un nuevo alumno y lo asocia a un curso.
@@ -102,7 +95,7 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   }
 - Escenario de uso: Registro de alumnos durante el proceso de matrícula.
 
-3.2 Listar Alumnos
+### 3.2 Listar Alumnos
 - Método: GET
 - Ruta: /alumnos
 - Descripción: Obtiene una lista de todos los alumnos junto con el nombre del curso en el que están matriculados.
@@ -118,11 +111,9 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   ]
 - Escenario de uso: Visualización general para control académico.
 
-======================================================
-4. AUTENTICACIÓN
-======================================================
+## 4. AUTENTICACIÓN
 
-4.1 Iniciar Sesión
+### 4.1 Iniciar Sesión
 - Método: POST
 - Ruta: /api/login
 - Descripción: Permite iniciar sesión a un profesor o alumno según credenciales.
@@ -152,12 +143,9 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   }
 - Escenario de uso: Acceso al sistema para utilizar funcionalidades según el tipo de usuario.
 
-======================================================
+## 5. PREGUNTAS
 
-5. PREGUNTAS
-======================================================
-
-5.1 Crear pregunta con opciones
+### 5.1 Crear pregunta con opciones
 - Método: POST
 - Ruta: /preguntas
 - Descripción: Permite que un profesor cree una nueva pregunta de alternativa con 4 opciones, especificando dificultad y materia.
@@ -190,5 +178,3 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   - El sistema asocia las opciones automáticamente a la pregunta creada.
   - El campo profesor_id debe corresponder a un profesor existente.
   - Este servicio utiliza una transacción para asegurar consistencia de datos.
-
-======================================================
