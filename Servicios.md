@@ -1,6 +1,55 @@
 # SERVICIOS DE LA API
 Sistema de Gestión Académica
 
+## Integración con APIs Empresariales
+
+### Sistema Actual
+
+Hemos desarrollado un sistema académico local en Express.js con las siguientes funcionalidades:
+- Gestión de profesores, cursos y alumnos.
+- Sistema de login básico.
+- Creación de preguntas de alternativa múltiple.
+- Ensayos con temporizador.
+- Base de datos local.
+
+### Integración de las APIs Solicitadas
+
+### Google Cloud
+Nos permitiría migrar el sistema local a la nube, de manera que pueda soportar miles de usuarios simultáneamente.
+- Cambiar mi base de datos local por **Cloud SQL**.
+- Usar **Cloud Storage** para archivos de cursos.
+- Implementar **OAuth 2.0** para login más seguro.
+
+### Google Workspace
+Nos permitiría conectar con herramientas de Google que la gente ya usa, para que los usuarios trabajen con herramientas familiares.
+- **Gmail API**: Enviar notificaciones automáticas cuando se crean ensayos o vencen plazos
+- **Google Calendar API**: Crear eventos automáticos para fechas de ensayos
+- **Google Drive API**: Permitir que profesores compartan materiales y alumnos entreguen tareas
+
+### ChromeOS Management
+Nos permitiría controlar dispositivos durante evaluaciones, evitando trampas.
+- Cuando un alumno inicia un ensayo, bloquear sitios web no académicos
+- Prevenir capturas de pantalla durante exámenes
+- Detectar si el estudiante cambia de ventana
+
+### Cisco Meraki
+Nos permitiría controlar el acceso a internet durante ensayos, obteniendo control total del entorno de evaluación.
+- Bloquear redes sociales y sitios de mensajería durante exámenes
+- Limitar ancho de banda solo a recursos educativos
+- Generar reportes de uso de red
+
+## Resultado Final
+Nuestro sistema se convertiría en una plataforma educativa empresarial, que:
+- Escala automáticamente según la demanda.
+- Ofrece evaluaciones completamente seguras.
+- Se integra con herramientas que profesores y alumnos ya conocen.
+- Controla tanto dispositivos como acceso a internet durante exámenes.
+
+Con ests APIs empresariales, buscaríamos potenciar la funcionalidad ya desarrollada, para crear algo mucho más robusto y profesional.
+
+
+***
+
 Este documento describe los servicios disponibles en la API desarrollada con Express.js. Cada servicio se detalla con su método HTTP, ruta, datos de entrada y respuesta esperada. Además, se indica el contexto o escenario de uso dentro del prototipo.
 
 ## 1. PROFESORES
