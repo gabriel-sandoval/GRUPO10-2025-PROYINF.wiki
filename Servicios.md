@@ -178,3 +178,59 @@ Este documento describe los servicios disponibles en la API desarrollada con Exp
   - El sistema asocia las opciones automáticamente a la pregunta creada.
   - El campo profesor_id debe corresponder a un profesor existente.
   - Este servicio utiliza una transacción para asegurar consistencia de datos.
+
+## 6. ENSAYOS CON TEMPORIZADOR
+### 6.1 Crear ensayo con tiempo
+- Método: POST/PUT
+- Ruta: /ensayos/:id/tiempo
+- Descripción: Permite que el profesor defina un tiempo máximo para el ensayo.
+
+- Cuerpo esperado:
+  {
+    "ensayo_id": 1,
+    "tiempo_limite": 60,
+    "unidad": "minutos"
+  }
+
+- Respuesta esperada:
+  {
+    "mensaje":"Tiempo asignado correctamente",
+    "ensayo_id": 1,
+    "tiempo_limite": 60
+  }
+
+- Escenario de uso: El profesor configura la duración del ensayo desde el panel de gestión.
+
+### 6.2 Iniciar ensayo con temporizador
+- Método: POST
+- Ruta: /ensayos/:id/iniciar
+- Descripción: Activa el temporizador cuando el estudiante inicia el ensayo.
+
+- Cuerpo esperado:
+  {
+    "alumno_id": 1,
+    "ensayo_id": 1
+  }
+
+- Respuesta esperada:
+  {
+    "sesion_id": "abc123",
+    "tiempo_restante": 60,
+    "fecha_inicio": "2025-06-13T10:00:00Z",
+    "fecha_limite": "2025-06-13T11:00:00Z"
+  }
+
+- Escenario de uso: Se activa el control de tiempo apenas el estudiante inicia el ensayo.
+
+### 6.3 Consultar Tiempo Restante
+- Método: GET
+- Ruta: /ensayos/:id/tiempo-restante/:alumno_id
+- Descripción: Dado un ensayo específico, el alumno consulta el tiempo restante.
+
+- Respuesta esperada:
+  {
+    "tiempo_restante": 30,
+    "estado": "activo"
+  }
+
+- Escenario de uso: Actualización del temporizador en tiempo real en el frontend.
