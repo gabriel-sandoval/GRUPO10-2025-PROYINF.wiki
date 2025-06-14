@@ -1,5 +1,7 @@
+======================================================
 SERVICIOS DE LA API
 Sistema de Gestión Académica
+======================================================
 
 Este documento describe los servicios disponibles en la API desarrollada con Express.js. Cada servicio se detalla con su método HTTP, ruta, datos de entrada y respuesta esperada. Además, se indica el contexto o escenario de uso dentro del prototipo.
 
