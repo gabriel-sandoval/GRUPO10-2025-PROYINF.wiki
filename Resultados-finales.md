@@ -9,7 +9,7 @@ El docente que ingresa a la plataforma, cuenta con las herramientas necesarias p
 ## Funcionalidad 3: Realización de ensayos
 El alumno que ingresa a la plataforma, puede visualizar todos los ensayos dispuestos por los docentes. Durante su realización, cuentan con navegación libre entre las preguntas, es decir, sin necesidad de seguir el orden dado o haber contestado preguntas previas. Además, cuentan con un sistema visual de colores que indica en azul la pregunta actual, en verde las preguntas que ya hayan sido contestadas y en gris/blanco las preguntas pendientes.
 
-# Funcionalidad 4: Análisis y Reportes
+## Funcionalidad 4: Análisis y Reportes
 Ambos usuarios de la plataforma, profesor o alumno, pueden acceder a una pestaña de visualización de resultados.
 
 En el caso de los docentes, tienen acceso a todos los ensayos que hayan sido completados por al menos un estudiante, junto a la cantidad de intentos totales realizados y el puntaje promedio obtenido. Además, cuando seleccionan un ensayo en específico, se muestra el mejor puntaje, el peor puntaje y el tiempo promedio dedicado a la realización del ensayo.
