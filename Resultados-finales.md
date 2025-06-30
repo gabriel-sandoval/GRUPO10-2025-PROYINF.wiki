@@ -18,6 +18,6 @@ En el caso de los docentes, tienen acceso a todos los ensayos que hayan sido com
 En el caso del estudiantado, tienen acceso a todos los ensayos que hayan completado al menos una vez. Por cada ensayo pueden ver sus resultados en cada intento realizado, y en cada intento pueden acceder a las respuestas seleccionadas, la respuesta correcta y el tiempo que se demoraron en completarlo.
 
 ## Matriz de trazabilidad
-
+Estas funcionalidades implementadas se relacionan con las historias de usuario desarrolladas según se detalla en la siguiente matriz de trazabilidad.
 
 ## ¿Fue un exito el proyecto?
