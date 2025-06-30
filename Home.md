@@ -2,7 +2,7 @@
 
 * [Evidencia proyecto base](evidencia-proyecto-base)
 * [Servicios](servicios)
-* [Resultados finales](resultados_finales)
+* [Resultados finales](resultados-finales)
 
 Elementos trabajados:
 
