@@ -20,11 +20,11 @@ En el caso del estudiantado, tienen acceso a todos los ensayos que hayan complet
 ## Matriz de trazabilidad
 Estas funcionalidades implementadas se relacionan con las historias de usuario desarrolladas según se detalla en la siguiente matriz de trazabilidad.
 
-| | HU001 | HU002 | HU003 | HU004 | HU005 |
+| **Historias de Usuario** | HU001 | HU002 | HU003 | HU004 | HU005 |
 |---|---|---|---|---|---|
-| **Funcionalidad 0: Infraestructura base** | | | | | |
-| **Funcionalidad 1: Gestión de ensayos** | X | | | | X |
-| **Funcionalidad 2: Realización de ensayos** | | | | X | |
-| **Funcionalidad 3: Análisis y reportes** | | X | X | | |
+| **Infraestructura base** | | | | | |
+| **Gestión de ensayos** | X | | | | X |
+| **Realización de ensayos** | | | | X | |
+| **Análisis y reportes** | | X | X | | |
 
 ## ¿Fue un exito el proyecto?
