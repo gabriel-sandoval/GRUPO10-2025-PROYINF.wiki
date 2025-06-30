@@ -1,4 +1,4 @@
-Durante este proyecto, desarrollamos una plataforma web que le permite a los docentes crear y gestionar ensayos, mientras los estudiantes pueden realizarlos y revisar sus resultados.
+Durante este proyecto, desarrollamos una plataforma web que le permite a los docentes crear y gestionar ensayos, y a los estudiantes realizarlos y revisar sus resultados.
 
 ## Funcionalidad 1: Infraestructura base
 Nuestro sistema implementado cuenta con una interfaz de bienvenida, que solicita identificar su rol como profesor o alumno. Una vez indicado, se puede ingresar a la plataforma a través de un login, especificando su nombre de usuario y contraseña.
