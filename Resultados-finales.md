@@ -21,7 +21,7 @@ En el caso del estudiantado, tienen acceso a todos los ensayos que hayan complet
 Estas funcionalidades implementadas se relacionan con las historias de usuario desarrolladas según se detalla en la siguiente matriz de trazabilidad.
 
 | | HU001: Agregar Preguntas | HU002: Ver Resultados | HU003: Analizar Resultados | HU004: Panel de Preguntas con color | HU005: Ensayos Cronometrados | HU006: Acceso del Profesor |
-|---|---|---|---|---|---|---|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Infraestructura base** | | | | | | X |
 | **Gestión de ensayos** | X | | | | X | |
 | **Realización de ensayos** | | | | X | | |
