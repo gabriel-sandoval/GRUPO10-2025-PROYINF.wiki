@@ -27,4 +27,9 @@ Estas funcionalidades implementadas se relacionan con las historias de usuario d
 | **Realización de ensayos** | | | | X | | |
 | **Análisis y reportes** | | X | X | | | |
 
-## ¿Fue un exito el proyecto?
+## ¿Fue un éxito el proyecto?
+Como equipo logramos desarrollar una plataforma amigable y completamente accesible desde distintos navegadores web, cumpliendo con uno de los objetivos principales establecidos al inicio del proyecto.
+
+Nuestra solución representa un avance significativo en el acceso del estudiantado a ensayos PAES, especialmente considerando que contarán con los dispositivos tecnológicos que el cliente proporcionará. La plataforma implementada facilita el seguimiento continuo y detallado de los docentes, en relación al progreso académico de sus alumnos. Además, incorporamos herramientas que simplifican y agilizan la creación de exámenes personalizados, otorgándoles la flexibilidad de generar evaluaciones que se adapten a las necesidades de sus estudiantes.
+
+Como resultado de estas implementaciones, técnicamente hemos logrado optimizar significativamente el manejo de pruebas por parte del cuerpo docente, y a medida que los estudiantes utilicen la plataforma, se verán mejor preparados para rendir las evaluaciones oficiales de alta exigencia. Este proyecto fue un éxito, ya que la combinación de estas mejoras representa un avance sustancial tanto en la eficiencia educativa como en la calidad de la preparación académica ofrecida a los estudiantes.
