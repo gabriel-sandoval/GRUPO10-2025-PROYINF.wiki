@@ -3,8 +3,8 @@ A continuación, se presentan los principales riesgos del proyecto, evaluando su
 
 ### 1. Retrasos en el desarrollo por falta de tiempo  
 - **Objetivo Afectado:** Cumplimiento de hitos  
-- **Impacto:** Medio  
-- **Probabilidad:** Baja  
+- **Impacto:** Alto  
+- **Probabilidad:** Alta  
 - **Medidas de Mitigación:**  
   - Distribuir bien los tiempos del equipo de trabajo  
   - Repartir el trabajo entre todos  
