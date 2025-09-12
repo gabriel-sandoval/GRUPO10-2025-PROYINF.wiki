@@ -10,4 +10,5 @@ Elementos trabajados:
 * [Actores relevantes y diagrama de contexto](actores-relevantes-y-diagrama-de-contexto)
 * [Modelo de dominio](modelo-de-dominio)
 * [Diagramas de secuencia](diagramas-de-secuencia)
+* [Autoevaluación del Proyecto](Autoevaluación-del-Proyecto)
 
