@@ -11,14 +11,14 @@ A continuación, se presentan los principales riesgos del proyecto, evaluando su
 - **Estado:** No activo y mitigado  
 - **Exposición:** Baja  
 
-### 2. Problemas de escalabilidad en la base de datos  
-- **Objetivo Afectado:** Desempeño y/o Disponibilidad del sistema  
+### 2. Uso de tecnologías Desconocida 
+- **Objetivo Afectado:** Desempeño en el cumplimiento de entregas 
 - **Impacto:** Medio  
-- **Probabilidad:** Media  
+- **Probabilidad:** Alta  
 - **Medidas de Mitigación:**  
-  - Optimizar consultas  
-  - Considerar índices en la base de datos  
-- **Estado:** No activo (pero monitoreado)  
+  - Planificar tiempo para capacitación en las nuevas herramientas
+  - Elegir responsables como referentes para cada tecnología
+- **Estado:** activo y en mitigación 
 - **Exposición:** Media  
 
 ### 3. Falta de validación de requisitos con usuarios reales  
