@@ -7,4 +7,8 @@ Actores relevantes:
 
 -Profesores: Personas con la capacidad para crear ensayos, agregar preguntas a la base de datos y poder revisar el promedio obtenido y los resultados de todos los ensayos de su curso.
 
+-Plataforma Mineduc: es la plataforma oficial del ministerio de educación de la cual nuestro sistema extraerá los resultados oficiales historícos
+
+-Google classroom: plataforma de la cual se obtendrán los alumnos presentes en una clase
+
 *** No consideramos un actor relevante el visualizador de reportes, ya que no es realmente un usuario de la plataforma. ***
