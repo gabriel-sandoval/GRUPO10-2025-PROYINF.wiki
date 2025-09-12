@@ -1,6 +1,8 @@
+**Resultados**
+
 Luego de un largo consenso en grupo, llegamos a esta conclusión con respecto a la actividad "Planning Poker", consideramos la complejidad, el esfuerzo de desarrollo (frontend, backend, base de datos) y las dependencias entre las HU's con el objetivo de estimar el esfuerzo de desarrollo del backlog inicial para nuestra plataforma.
 
-**Tabla de resultados:**
+**Lista de resultados:**
 
 * HU 1: Agregar preguntas con alternativas, dificultad y materia (PUNTAJE: 8)
 * HU 2: Ver puntaje y respuestas correctas de un ensayo (PUNTAJE: 8)
