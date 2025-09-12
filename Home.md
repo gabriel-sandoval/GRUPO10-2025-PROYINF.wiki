@@ -13,3 +13,5 @@ Elementos trabajados:
 
 * [Autoevaluación del Proyecto](Autoevaluación-del-Proyecto)
 * [Riesgos del Proyecto](Riegos-del-proyecto)
+* [Planning Poker ‐ Resultados](Planning Poker ‐ Resultados)
+
