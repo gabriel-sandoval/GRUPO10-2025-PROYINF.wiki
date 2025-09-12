@@ -21,7 +21,6 @@ Hubo progreso constante en todas las entregas de los hitos. Las prácticas utili
 
 ### 7. Equipo: Colaborando - Nivel 3  
 Llevamos un semestre trabajando juntos en este proyecto, lo que nos ha permitido conocernos mejor y generar confianza entre nosotros. Mantenemos una comunicación constante sobre los avances y las dificultades que surgen en cada entrega, lo que facilita la retroalimentación y el apoyo mutuo. Cada integrante se siente en confianza para expresar su opinión respecto al trabajo de los demás. Además, todos estamos comprometidos con entregar al cliente el mejor producto posible, lo cual lograremos trabajando de manera unificada como equipo.
----
 
 ## Alphas Principales  
 Como equipo, identificamos dos alphas como prioritarias para el avance del proyecto, junto con las medidas concretas que serán implementadas para alcanzar el siguiente estado.  
@@ -31,4 +30,4 @@ Para avanzar al siguiente estado, debemos satisfacer el requerimiento pendiente,
 
 **Sistema de Software**  
 Para avanzar al estado “Listo”, nos enfocaremos en hacer la interfaz completamente intuitiva, complementada con elementos de ayuda como tooltips que expliquen funcionalidades específicas cuando sea necesario. Esto asegurará que los usuarios puedan navegar sin necesidad de documentación externa. Adicionalmente, realizaremos reuniones de feedback para confirmar que el sistema cumple con las expectativas establecidas. Finalmente, estableceremos un plan de mantenimiento y soporte tras la entrega, definiendo responsabilidades y canales de comunicación claros.  
----
+
