@@ -1,5 +1,5 @@
 Aquí va el diagrama de contexto junto a los actores relevantes:
-![Captura de pantalla 2025-04-25 193141](https://github.com/user-attachments/assets/fa545ae1-f8f5-41e4-b52d-4bbd13218fe8)
+<img width="962" height="633" alt="Captura de pantalla 2025-09-12 110349" src="https://github.com/user-attachments/assets/4235f2a2-297b-425a-a2d9-2b5e2dccc96e" />
 
 Actores relevantes:
 
