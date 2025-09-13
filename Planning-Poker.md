@@ -15,8 +15,15 @@ Luego de un largo consenso en grupo, llegamos a esta conclusión con respecto a 
 
 **Conclusiones**
 
-**HU de Mayor Valor/Complejidad:**
+**HU de Mayor Valor, complejidad e importancia:**
 
 La HU #10 ("Ver resultados por tema y evolución") fue identificada como la de mayor complejidad (21 puntos), ya que constituye un módulo de análisis avanzado el cual mas que nada genera un impacto importante en el desarrollo del alumno.
+
+**HU's Prioritarias**
+
+HU #11 (13 puntos) - Sistema de análisis por pregunta que necesita cálculos estadísticos de rendimiento y es de gran interés para los profesores.
+
+
+
 
 
