@@ -18,18 +18,18 @@
 
 ## Endpoint 2:  GET /api/cursos
 
-### Caso 1: Obtener cursos ordenados por nombre y campos esperados
+### Caso 1: Obtener listado de cursos ordenados
 
 |       Elemento        | Descripción |
 |-----------------------|-------------|
 | Input | `GET /api/cursos` |
-| Output Esperado       | Estado 200, JSON con los cursos ordenados por nombre. |
-| Contexto de Ejecución | Hay cursos ingresados en la BD |
+| Output Esperado       | Estado 200, JSON con los cursos ordenados por nombre ascendentemente. |
+| Contexto de Ejecución | Cursos existentes en la base de datos. |
 
-### Caso 2: Verificar respuesta cuando el id no existe
+### Caso 2: Obtener curso inexistente
 
 |       Elemento        | Descripción |
 |-----------------------|-------------|
 | Input | `GET /api/cursos/9999` |
 | Output Esperado       | Estado 404, JSON con '{error: "Curso no encontrado}'. |
-| Contexto de Ejecución | No existe curso con id: 9999 |
+| Contexto de Ejecución | No existe curso con 'id=9999' en la base de datos.|
