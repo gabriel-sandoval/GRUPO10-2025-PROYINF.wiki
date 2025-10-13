@@ -1,29 +1,59 @@
-**Resultados**
 
-Luego de un largo consenso en grupo, llegamos a esta conclusión con respecto a la actividad "Planning Poker", consideramos la complejidad, el esfuerzo de desarrollo (frontend, backend, base de datos) y las dependencias entre las HU's con el objetivo de estimar el esfuerzo de desarrollo del backlog inicial para nuestra plataforma.
+## Introducción
 
-**Lista de resultados:**
+En este planning poker utilizamos la escala de Fibonacci (1, 2, 3, 5, 8, 13) para estimar la complejidad de las historias de usuario. Es fundamental entender que la dificultad técnica NO determina la prioridad. La priorización se basa en el valor para el usuario y el impacto en el producto, no en la complejidad de implementación.
+
+## Matriz de Story Points Utilizada
+
+| Story Point | Esfuerzo Requerido | Tiempo Estimado | Complejidad | Incertidumbre |
+|-------------|---------------------|-----------------|-------------|---------------|
+| 1           | Esfuerzo mínimo     | Minutos         | Complejidad baja | Ninguna     |
+| 2           | Esfuerzo mínimo     | Horas           | Complejidad baja | Ninguna     |
+| 3           | Esfuerzo leve       | 1 día           | Complejidad baja | Baja        |
+| 5           | Esfuerzo moderado   | Pocos días      | Complejidad media | Moderada   |
+| 8           | Esfuerzo severo     | 1 semana        | Complejidad media | Moderada   |
+| 13          | Esfuerzo máximo     | 1 mes           | Complejidad alta  | Alta       |
+
+## Tabla de Priorización Final
+
+| HU   | Descripción                       | Prioridad | Story Points | Valor Usuario | Justificación Técnica |
+|------|-----------------------------------|-----------|--------------|---------------|----------------------|
+| 008  | Práctica con preguntas libres    | 1         | 13           | ⭐⭐⭐⭐⭐       | **Máximo esfuerzo**: Dado que es un módulo completo de práctica. **Alta complejidad**: Lógica de selección, temporizador, UI. **Alta incertidumbre**: Diseño de experiencia |
+| 007  | Ensayos por clase específica     | 2         | 3            | ⭐⭐⭐⭐⭐       | **Esfuerzo leve**, **Baja complejidad**: CRUD de asignaciones. **Baja incertidumbre**: Dado que tiene un patrón conocido |
+| 009  | Historial de resultados          | 3         | 5            | ⭐⭐⭐          | **Esfuerzo moderado**: Consultas históricas + gráficos. **Complejidad media**: Visualización de datos temporales |
+| 010  | % acierto por pregunta           | 4         | 8            | ⭐⭐⭐          | **Esfuerzo severo**: Análisis estadístico. **Complejidad media-alta**: Procesamiento y visualización de datos |
+| 011B | Sync Google Classroom            | 5         | 13           | ⭐⭐            | **Máximo esfuerzo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alta incertidumbre**: Dependencia de externos |
 
 
-* HU 7: Restringir ensayos a una clase específica (PUNTAJE: 4)
-* HU 8: Practicar con preguntas de temas específicos (PUNTAJE: 21)
-* HU 9: Revisar resultados históricos de todos mis ensayos (PUNTAJE: 5)
-* HU 10: Revisar aciertos por pregunta y evolución en el tiempo (PUNTAJE: 8)
-* HU 11: Revisar aciertos por preguntas (PUNTAJE: 13)
+
+## Explicación de la Priorización
+**¿Por qué HU_008 es la más prioritaria?**
+
+VALOR: Es la funcionalidad más valiosa para los estudiantes, permitiendo práctica flexible sin tiempo completo.
+
+DIFERENCIACIÓN: Característica única que distingue la plataforma de competidores
+
+IMPACTO DIRECTO: Resuelve necesidad inmediata de estudio eficiente
+
+**¿Por qué HU_007 es segunda prioridad?**
+
+ES CRÍTICA PARA PROFESORES: Sin esta funcionalidad, los profesores no pueden gestionar clases efectivamente
+
+POCO TRABAJO, MUCHO BENEFICIO: Máximo valor por mínimo esfuerzo (solo 3 puntos)
+
+FUNDAMENTAL: Base necesaria para otras funcionalidades de gestión
+
+**Relación Prioridad vs. Dificultad**
+Observamos claramente que no hay correlación entre prioridad y dificultad:
+
+HU_008: Prioridad 1 - Dificultad 13 (máxima)
+
+HU_007: Prioridad 2 - Dificultad 3 (mínima)
+
+HU_011B: Prioridad 5 - Dificultad 13 (máxima)
 
 
-
-**Conclusiones**
-
-**HU de Mayor Valor, complejidad e importancia:**
-
-La HU #8 fue identificada como la de mayor complejidad (21 puntos), ya que constituye un módulo de análisis avanzado el cual mas que nada genera un impacto importante en el desarrollo del alumno.
-
-**HU's Prioritarias**
-
-HU #11 (13 puntos) - Sistema de análisis por pregunta que necesita cálculos estadísticos de rendimiento y es de gran interés para los profesores.
-
-
-
+## Conclusión
+La priorización refleja estrategia de producto sobre consideraciones técnicas. Se priorizan funcionalidades que entreguen valor inmediato a usuarios clave (estudiantes y profesores), aunque impliquen mayor complejidad de desarrollo. Este MVP (Minimum Viable Product) debe incluir HU_008 y HU_007 para esta entrega, dejando HU_011B para iteraciones futuras por su alta complejidad y menor valor relativo.
 
 
