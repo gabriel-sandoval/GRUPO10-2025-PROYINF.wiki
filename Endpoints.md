@@ -4,6 +4,6 @@
 
 |       Elemento        | Descripción |
 |-----------------------|-------------|
-| Input | {"nombre": "Martina Alvarez", "email": "martina@profesor.com", "password": "5678", "asignatura": "Matemáticas"} |
+| Input | `{"nombre": "Martina Alvarez", "email": "martina@profesor.com", "password": "5678", "asignatura": "Matemáticas"}` |
 | Output Esperado       | Estado 201, JSON con datos del profesor creado: id, nombre, email, password, asignatura. |
 | Contexto de Ejecución | Email no registrado previamente en la Base de Datos |
