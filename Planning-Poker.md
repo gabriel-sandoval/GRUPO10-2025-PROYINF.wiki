@@ -18,11 +18,11 @@ En este planning poker utilizamos la escala de Fibonacci (1, 2, 3, 5, 8, 13) par
 
 | HU   | Descripción                       | Prioridad | Story Points | Valor Usuario | Justificación Técnica |
 |------|-----------------------------------|-----------|--------------|---------------|----------------------|
-| 008  | Práctica con preguntas libres    | 1         | 13           | ⭐⭐⭐⭐⭐       | **Máximo esfuerzo**: Dado que es un módulo completo de práctica. **Alta complejidad**: Lógica de selección, temporizador, UI. **Alta incertidumbre**: Diseño de experiencia |
-| 007  | Ensayos por clase específica     | 2         | 3            | ⭐⭐⭐⭐⭐       | **Esfuerzo leve**, **Baja complejidad**: CRUD de asignaciones. **Baja incertidumbre**: Dado que tiene un patrón conocido |
-| 009  | Historial de resultados          | 3         | 5            | ⭐⭐⭐          | **Esfuerzo moderado**: Consultas históricas + gráficos. **Complejidad media**: Visualización de datos temporales |
-| 010  | % acierto por pregunta           | 4         | 8            | ⭐⭐⭐          | **Esfuerzo severo**: Análisis estadístico. **Complejidad media-alta**: Procesamiento y visualización de datos |
-| 011B | Sync Google Classroom            | 5         | 13           | ⭐⭐            | **Máximo esfuerzo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alta incertidumbre**: Dependencia de externos |
+| 008  | Práctica con preguntas libres    | 1         | 13           | Muy Alto       | **Máximo esfuerzo**: Dado que es un módulo completo de práctica. **Alta complejidad**: Lógica de selección, temporizador, UI. **Alta incertidumbre**: Diseño de experiencia |
+| 007  | Ensayos por clase específica     | 2         | 3            | Muy Alto       | **Esfuerzo leve**, **Baja complejidad**: CRUD de asignaciones. **Baja incertidumbre**: Dado que tiene un patrón conocido |
+| 009  | Historial de resultados          | 3         | 5            | Alto          | **Esfuerzo moderado**: Consultas históricas + gráficos. **Complejidad media**: Visualización de datos temporales |
+| 010  | % acierto por pregunta           | 4         | 8            | Alto          | **Esfuerzo severo**: Análisis estadístico. **Complejidad media-alta**: Procesamiento y visualización de datos |
+| 011B | Sync Google Classroom            | 5         | 13           | Medio            | **Máximo esfuerzo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alta incertidumbre**: Dependencia de externos |
 
 
 
