@@ -54,6 +54,6 @@ HU_011B: Prioridad 5 - Dificultad 13 (máxima)
 
 
 ## Conclusión
-La priorización refleja estrategia de producto sobre consideraciones técnicas. Se priorizan funcionalidades que entreguen valor inmediato a usuarios clave (estudiantes y profesores), aunque impliquen mayor complejidad de desarrollo. Este MVP (Minimum Viable Product) debe incluir HU_008 y HU_007 para esta entrega, dejando HU_011B para iteraciones futuras por su alta complejidad y menor valor relativo.
+En la priorización, nos guiamos por la estrategia de producto, más allá de los aspectos técnicos. Se priorizan funcionalidades que entreguen valor inmediato a usuarios clave (estudiantes y profesores), aunque impliquen mayor complejidad de desarrollo. Este MVP (Minimum Viable Product) debe incluir HU_008 y HU_007 para esta entrega, dejando HU_011B para iteraciones futuras por su alta complejidad y menor valor relativo.
 
 
