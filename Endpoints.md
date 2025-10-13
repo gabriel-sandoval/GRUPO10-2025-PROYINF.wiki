@@ -1,4 +1,4 @@
-## Endpoint 1:POST /api/profesores
+## Endpoint 1:  POST /api/profesores
 
 ### Caso 1: Crear un profesor válido
 
