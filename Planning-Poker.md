@@ -43,7 +43,7 @@ POCO TRABAJO, MUCHO BENEFICIO: Máximo valor por mínimo esfuerzo (solo 3 puntos
 
 FUNDAMENTAL: Base necesaria para otras funcionalidades de gestión
 
-**Relación Prioridad vs. Dificultad**
+**Relación Prioridad vs. Dificultad:**
 Observamos claramente que no hay correlación entre prioridad y dificultad:
 
 HU_008: Prioridad 1 - Dificultad 13 (máxima)
