@@ -15,3 +15,10 @@
 | Input | `{"nombre": "Joaquín Quezada", "asignatura": "Lenguaje"}` |
 | Output Esperado       | Estado 400, mensaje "Faltan campos obligatorios". |
 | Contexto de Ejecución | Cualquier estado. |
+
+## Endpoint 2:  GET /api/cursos
+
+### Caso 1: Obtener cursos ordenados por nombre y campos esperados
+
+|       Elemento        | Descripción |
+|-----------------------|-------------|
