@@ -12,6 +12,6 @@
 
 |       Elemento        | Descripción |
 |-----------------------|-------------|
-| Input | `{"nombre": "Joaquín Quezada"}` |
+| Input | `{"nombre": "Joaquín Quezada", "asignatura": "Lenguaje"}` |
 | Output Esperado       | Estado 400, mensaje "Faltan campos obligatorios". |
 | Contexto de Ejecución | Cualquier estado. |
