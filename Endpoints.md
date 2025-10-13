@@ -22,3 +22,14 @@
 
 |       Elemento        | Descripción |
 |-----------------------|-------------|
+| Input | `GET /api/cursos` |
+| Output Esperado       | Estado 200, JSON con los cursos ordenados por nombre. |
+| Contexto de Ejecución | Hay cursos ingresados en la BD |
+
+### Caso 2: Verificar respuesta cuando el id no existe
+
+|       Elemento        | Descripción |
+|-----------------------|-------------|
+| Input | `GET /api/cursos/9999` |
+| Output Esperado       | Estado 404, JSON con '{error: "Curso no encontrado}'. |
+| Contexto de Ejecución | No existe curso con id: 9999 |
