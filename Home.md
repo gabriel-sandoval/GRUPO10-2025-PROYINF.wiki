@@ -15,3 +15,4 @@ Elementos trabajados:
 * [Riesgos del Proyecto](Riegos-del-proyecto)
 * [Planning Poker](Planning-Poker)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+* [Endpoints](Endpoints)
