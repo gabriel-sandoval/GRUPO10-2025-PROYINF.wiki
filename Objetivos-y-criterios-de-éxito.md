@@ -7,3 +7,4 @@ Criterios de Éxito:
 * Banco de pregunta cumple con cubrir los temas que entran en la PAES
 * Docentes Podrán hacer un Seguimiento del Progreso de sus alumnos mediante Grafico de Progreso de Puntajes en el tiempo.
 * Disminuir el tiempo que necesita el profesor para realizar ensayos en un 30%.
+* Mejorar resultados de los estudiante comparando su primer ensayo contra el ultimo al momento de medirlo
