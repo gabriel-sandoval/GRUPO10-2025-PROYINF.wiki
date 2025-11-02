@@ -21,3 +21,4 @@
 - [Planning Poker](Planning-Poker)
 - [Proceso Descrito por el Cliente](Proceso-descrito-por-el-cliente)
 - [Endpoints del Sistema](Endpoints)
+- [Evaluacion de Arquitectura](Evaluacion-de-arquitectura)
