@@ -1,5 +1,5 @@
-Se identificaron 3 concerns importantes del cliente que impactan atributos de calidad y desiciones de arquitectura de nuestra solucion:
-1. ## Usabilidad para los estudiantes y profesores
+Se identificaron 3 concerns importantes del cliente que impactan atributos de calidad y decisiones de arquitectura de nuestra solución:
+## 1. Usabilidad para los estudiantes y profesores
 
 Los usuarios deben interactuar facialmente con la plataforma.
 Deben poder rendir ensayos, revisar resultados, crear ensayos, etc. Sin necesitar de conocimiento técnicos.
@@ -9,7 +9,7 @@ Deben poder rendir ensayos, revisar resultados, crear ensayos, etc. Sin necesita
 * Validación y feedback visual inmediato para no tener confusiones.
 
 ### Diseño actual
-La arquitectura separa el frontend y backend, permitiendo una interfaz dinamica que responde rapidamente a las acciones del usuario. Ademas de formularios y flujos con mensajes de error y confirmacion.
+La arquitectura separa el frontend y backend, permitiendo una interfaz dinámica que responde rápidamente a las acciones del usuario. Además de formularios y flujos con mensajes de error y confirmación.
 
 ### Trade-offs y riesgos
 * Mas complejidad en el frontend, por lo que se requiere mas mantenimiento.
