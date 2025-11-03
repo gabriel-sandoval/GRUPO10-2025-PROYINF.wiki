@@ -1,31 +1,8 @@
-## **HU 1 – Estudiante practica con preguntas específicas**
-Pruebas realizadas:
+## Rationale de modificaciones en Hito 4
 
-GET /api/preguntas/banco/:asignatura devolvió correctamente preguntas con alternativas cuando la asignatura existía.
-
-Para asignaturas inexistentes devolvió lista vacía (200): cumple con usabilidad, aunque se discutió si sería más claro devolver 404.
-
-Evaluación arquitectónica:
-
-Usabilidad: mensajes claros en la mayoría de los casos.
-
-Disponibilidad: el sistema responde siempre, incluso con parámetros inválidos.
-
-Escalabilidad: el filtrado por asignatura permite crecer sin afectar rendimiento.
-
-## **HU 2 – Profesor restringe ensayos a su curso**
-Pruebas realizadas:
-
-POST /api/ensayos con curso válido y preguntas válidas: en algunos casos funcionó, en otros devolvió 500 por inconsistencias de datos.
-
-POST /api/ensayos con curso inexistente devolvió 400 : validación correcta.
-
-GET /api/ensayos/disponibles?curso_id=1 devolvió ensayos filtrados por curso → cumple con el criterio de aceptación.
-
-Evaluación arquitectónica:
-
-Usabilidad: mensajes de error claros cuando el curso no existe.
-
-Disponibilidad: falla intermitente (500) muestra necesidad de robustecer validaciones.
-
-Escalabilidad: el filtrado por curso es eficiente y soporta crecimiento.
+| HU | Problema detectado en pruebas | Modificación realizada | Rationale (justificación) | Trade‑offs |
+|----|-------------------------------|-------------------------|----------------------------|------------|
+| **HU 1 – Estudiante practica con preguntas específicas** | La ruta `/api/preguntas/banco/` sin parámetro devolvía 404 en vez de 400. | Se decidió aceptar 404 como comportamiento válido y documentarlo. | Mantener 404 es consistente con Express, evita lógica adicional y simplifica el diseño. | Se pierde un mensaje más explícito (400 “Asignatura requerida”), pero se gana coherencia con el framework. |
+| **HU 1 – Estudiante practica con preguntas específicas** | Para asignaturas inexistentes devolvía lista vacía (200). | Se mantuvo este comportamiento y se documentó. | Entregar lista vacía evita errores innecesarios y mantiene la disponibilidad. | Puede ser menos claro para el usuario final, pero asegura que la API nunca falle. |
+| **HU 2 – Profesor restringe ensayos a su curso** | `POST /api/ensayos` devolvía 500 cuando las preguntas no existían. | Se agregó validación previa de existencia de curso y preguntas antes de insertar. | Mejora la disponibilidad al evitar errores internos y la usabilidad al entregar mensajes claros. | Se agrega una consulta extra a la BD, aumentando levemente el tiempo de respuesta. |
+| **HU 2 – Profesor restringe ensayos a su curso** | Dependencia de IDs fijos en pruebas (curso=1, preguntas=[1,2]) generaba fallos intermitentes. | Se modificaron las pruebas para generar datos únicos con `uuid` y crear preguntas de prueba en `setUpClass`. | Asegura reproducibilidad y elimina dependencia de datos preexistentes. | Se incrementa la complejidad de los tests, pero se gana estabilidad. |
