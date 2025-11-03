@@ -1,4 +1,4 @@
-HU 1 – Estudiante practica con preguntas específicas
+## **HU 1 – Estudiante practica con preguntas específicas**
 Pruebas realizadas:
 
 GET /api/preguntas/banco/:asignatura devolvió correctamente preguntas con alternativas cuando la asignatura existía.
@@ -13,7 +13,7 @@ Disponibilidad: el sistema responde siempre, incluso con parámetros inválidos.
 
 Escalabilidad: el filtrado por asignatura permite crecer sin afectar rendimiento.
 
-HU 2 – Profesor restringe ensayos a su curso
+## **HU 2 – Profesor restringe ensayos a su curso**
 Pruebas realizadas:
 
 POST /api/ensayos con curso válido y preguntas válidas: en algunos casos funcionó, en otros devolvió 500 por inconsistencias de datos.
