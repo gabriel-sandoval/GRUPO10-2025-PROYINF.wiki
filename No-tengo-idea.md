@@ -14,8 +14,9 @@ Ambos tests pasaron exitosamente, demostrando que:
 -  El sistema filtra adecuadamente los ensayos por `curso_id`
 -  Los alumnos solo visualizan ensayos asignados a su curso
 
-**Decisión de Iteración:**
- **NO SE REQUIEREN MODIFICACIONES** - La HU está completamente implementada y validada según los criterios de aceptación.
+ +No se requieren modificaciones de código La HU está bien implementada.
+ + Se mejoraran los criterios de aceptación
+
 
 ---
 
@@ -31,7 +32,7 @@ Todos los tests pasaron correctamente, confirmando que:
 - Retorna únicamente preguntas de la asignatura solicitada
 -  Maneja elegantemente asignaturas sin preguntas disponibles (retorna array vacío)
 
-**Decisión de Iteración:**
- **NO SE REQUIEREN MODIFICACIONES** - La funcionalidad base de etiquetas por asignatura está completamente validada.
+ +No se requieren modificaciones de código La HU está bien implementada.
+ + Se mejoraran los criterios de aceptación.
 
 ---
