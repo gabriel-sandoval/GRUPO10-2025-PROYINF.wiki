@@ -43,7 +43,7 @@ Si el sistema no escala, puede aumentar el tiempo en la generación de estadíst
 * Modulo dedicado a procesamiento de resultados.
 
 ### Diseño actual
-Se consta de una base de datos optimizada para consultas de gran volumen. Además de servicio de resultados y calculo de puntaje se realizan de manera independiente. (REVISAR BIEN QUE SEA ASI)
+Actualmente, el sistema almacena los resultados mediante una única ruta en el backend (POST /resultados), que guarda en la base de datos SQL el puntaje calculado en el frontend junto con las respuestas y la fecha. Todo el proceso de cálculo de puntajes y generación de estadísticas, como promedio o mejor resultado, se realiza del lado del cliente, a partir de los datos locales, sin consultas optimizadas ni procesos en el servidor. Este enfoque simplifica la implementación, pero limita la escalabilidad al depender del procesamiento en el navegador y carecer de un módulo dedicado o mecanismos de análisis eficientes en el backend.
 
 ### Trade-offs y riesgos
 * Complejidad de integración entre servicios.
