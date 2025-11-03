@@ -1,9 +1,9 @@
 # Hito 4 - Iteración de HUs Basada en Pruebas
 
 ## 📊 Resultados de Pruebas y Análisis
-Para realizar esta parte se crearon 4 nuevos test
+Para realizar esta parte se crearon 4 nuevos test que sean acorde a las HU trabajadas en el semestre.
 
-### HU 1: Filtro por Curso en Ensayos 
+### HU 7: Filtro por Curso en Ensayos 
 
 **Tests Ejecutados:**
 - `test_crear_ensayo_curso_inexistente` → **PASS** 
@@ -21,7 +21,7 @@ Ambos tests pasaron exitosamente, demostrando que:
 
 ---
 
-###  HU 2: Estudio Libre por Etiquetas 
+###  HU 8: Estudio Libre por Etiquetas 
 
 **Tests Ejecutados:**
 - `test_banco_por_asignatura_valida` → **PASS**
