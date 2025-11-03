@@ -1,6 +1,6 @@
 ## Rationale de modificaciones en Hito 4
 
-| HU | Problema detectado en pruebas | Modificación realizada | Rationale (justificación) | Trade‑offs |
+| HU | Problema detectado en pruebas | Modificación realizada | Rationale  | Trade‑offs |
 |----|-------------------------------|-------------------------|----------------------------|------------|
 | **HU 1 – Estudiante practica con preguntas específicas** | La ruta `/api/preguntas/banco/` sin parámetro devolvía 404 en vez de 400. | Se decidió aceptar 404 como comportamiento válido y documentarlo. | Mantener 404 es consistente con Express, evita lógica adicional y simplifica el diseño. | Se pierde un mensaje más explícito (400 “Asignatura requerida”), pero se gana coherencia con el framework. |
 | **HU 1 – Estudiante practica con preguntas específicas** | Para asignaturas inexistentes devolvía lista vacía (200). | Se mantuvo este comportamiento y se documentó. | Entregar lista vacía evita errores innecesarios y mantiene la disponibilidad. | Puede ser menos claro para el usuario final, pero asegura que la API nunca falle. |
