@@ -22,4 +22,4 @@
 - [Proceso Descrito por el Cliente](Proceso-descrito-por-el-cliente)
 - [Endpoints del Sistema](Endpoints)
 - [Evaluación de Arquitectura](Evaluacion-de-arquitectura)
-- [NO SE](no tengo idea)
+- [NO SE](No-tengo-idea)
