@@ -26,7 +26,7 @@ Durante la realización de ensayos el sistema debe estar operativo en todo momen
 * Base de datos replicada y respaldos automáticos.
 
 ### Diseño actual
-El sistema cuenta con un endpoint para registrar el resultado completo de un ensayo (POST /resultados), el cual almacena en la base de datos las respuestas enviadas por el alumno junto con el puntaje y la fecha. Actualmente este guardado se realiza cuando el alumno termina o envía el ensayo, por lo que no existe un mecanismo de guardado automático periódico durante la ejecución del ensayo. En consecuencia, ante una caída del cliente o del servidor durante la rendición, podría perderse el progreso no enviado. Esta situación representa una brecha respecto al objetivo de disponibilidad y continuidad durante los ensayos.
+El backend está estructurado de forma modular mediante rutas separadas que agrupan las distintas funcionalidades del sistema, todas ejecutadas dentro de un único servicio Node.js desplegado con Docker Compose. Esta configuración facilita el mantenimiento, pero implica que una caída del contenedor afectaría a todo el sistema. El backend cuenta con un endpoint que guarda el resultado completo de cada ensayo, registrando las respuestas y el puntaje al finalizar la rendición; sin embargo, no dispone de un mecanismo de guardado automático o periódico, lo que podría generar pérdida de progreso en caso de interrupciones. Además, la base de datos SQL centraliza la información sin contar con replicación ni respaldos automatizados, lo que representa un punto de mejora en la disponibilidad y tolerancia a fallos.
 
 ### Trade-offs y riesgos
 * Aumento de complejidad operativa al mantener replicas y sincronizar datos en la base de datos.
