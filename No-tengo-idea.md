@@ -1,29 +1,33 @@
-📊 Resultados de Pruebas y Análisis
-Para realizar esta parte se crearon 4 nuevos test que sean acorde a las HU trabajadas en el semestre.
+## Casos de Prueba y Análisis
+Para realizar esta parte se crearon 4 nuevos test, alineados a las Historias de Usuario trabajadas en el semestre.
 
-HU 7: Filtro por Curso en Ensayos
-Tests Ejecutados:
+---
 
-test_crear_ensayo_curso_inexistente → PASS
-test_listar_ensayos_por_curso → PASS
-Resultado: Ambos tests pasaron exitosamente, demostrando que:
+### HU 7: Filtro por Curso en Ensayos
+**Tests Ejecutados**
 
-El sistema rechaza correctamente ensayos para cursos inexistentes (retorna error 400)
-El sistema filtra adecuadamente los ensayos por curso_id
-Los alumnos solo visualizan ensayos asignados a su curso
-+No se requieren modificaciones de código La HU está bien implementada.
+- `test_crear_ensayo_curso_inexistente` → PASS
+- `test_listar_ensayos_por_curso` → PASS
 
-Se mejoraran los criterios de aceptación
-HU 8: Estudio Libre por Etiquetas
-Tests Ejecutados:
+**Resultado:** Ambos tests pasaron exitosamente, demostrando que:
 
-test_banco_por_asignatura_valida → PASS
-test_banco_asignatura_inexistente → PASS
-Resultado: Todos los tests pasaron correctamente, confirmando que:
+- El sistema rechaza correctamente ensayos para cursos inexistentes (retorna error 400).
+- El sistema filtra adecuadamente los ensayos por `curso_id`.
+- Los alumnos solo visualizan ensayos asignados a su curso.
 
-El banco filtra preguntas correctamente por asignatura
-Retorna únicamente preguntas de la asignatura solicitada
-Maneja asignaturas sin preguntas disponibles (retorna array vacío)
-+No se requieren modificaciones de código La HU está bien implementada.
+**Conclusión:** No se requieren modificaciones de código porque la HU está implementada correctamente. Se mejoraran los criterios de aceptación.
 
-Se mejoraran los criterios de aceptación.
+
+### HU 8: Estudio Libre por Etiquetas
+**Tests Ejecutados**
+
+- `test_banco_por_asignatura_valida` → PASS
+- `test_banco_asignatura_inexistente` → PASS
+
+**Resultado:** Todos los tests pasaron correctamente, confirmando que:
+
+- El banco filtra preguntas correctamente por asignatura.
+- Retorna únicamente preguntas de la asignatura solicitada.
+- Maneja asignaturas sin preguntas disponibles (retorna array vacío).
+
+**Conclusión:** No se requieren modificaciones de código porque la HU está implementada correctamente. Se mejoraran los criterios de aceptación.
