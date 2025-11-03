@@ -31,7 +31,7 @@ Ambos tests pasaron exitosamente, demostrando que:
 Todos los tests pasaron correctamente, confirmando que:
 -  El banco filtra preguntas correctamente por asignatura
 - Retorna únicamente preguntas de la asignatura solicitada
--  Maneja elegantemente asignaturas sin preguntas disponibles (retorna array vacío)
+-  Maneja asignaturas sin preguntas disponibles (retorna array vacío)
 
  +No se requieren modificaciones de código La HU está bien implementada.
  + Se mejoraran los criterios de aceptación.
