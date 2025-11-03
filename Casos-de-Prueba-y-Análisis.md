@@ -1,4 +1,4 @@
-## Casos de Prueba y Análisis
+
 Para realizar esta parte se crearon 4 nuevos test, alineados a las Historias de Usuario trabajadas en el semestre.
 
 ---
