@@ -1,6 +1,7 @@
 # Hito 4 - Iteración de HUs Basada en Pruebas
 
 ## 📊 Resultados de Pruebas y Análisis
+Para realizar esta parte se crearon 4 nuevos test
 
 ### HU 1: Filtro por Curso en Ensayos 
 
