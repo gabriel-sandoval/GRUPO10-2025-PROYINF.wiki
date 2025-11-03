@@ -1,8 +1,37 @@
-## Rationale de modificaciones en Hito 4
+# Hito 4 - Iteración de HUs Basada en Pruebas
 
-| HU | Problema detectado en pruebas | Modificación realizada | Rationale (justificación) | Trade‑offs |
-|----|-------------------------------|-------------------------|----------------------------|------------|
-| **HU 1 – Estudiante practica con preguntas específicas** | La ruta `/api/preguntas/banco/` sin parámetro devolvía 404 en vez de 400. | Se decidió aceptar 404 como comportamiento válido y documentarlo. | Mantener 404 es consistente con Express, evita lógica adicional y simplifica el diseño. | Se pierde un mensaje más explícito (400 “Asignatura requerida”), pero se gana coherencia con el framework. |
-| **HU 1 – Estudiante practica con preguntas específicas** | Para asignaturas inexistentes devolvía lista vacía (200). | Se mantuvo este comportamiento y se documentó. | Entregar lista vacía evita errores innecesarios y mantiene la disponibilidad. | Puede ser menos claro para el usuario final, pero asegura que la API nunca falle. |
-| **HU 2 – Profesor restringe ensayos a su curso** | `POST /api/ensayos` devolvía 500 cuando las preguntas no existían. | Se agregó validación previa de existencia de curso y preguntas antes de insertar. | Mejora la disponibilidad al evitar errores internos y la usabilidad al entregar mensajes claros. | Se agrega una consulta extra a la BD, aumentando levemente el tiempo de respuesta. |
-| **HU 2 – Profesor restringe ensayos a su curso** | Dependencia de IDs fijos en pruebas (curso=1, preguntas=[1,2]) generaba fallos intermitentes. | Se modificaron las pruebas para generar datos únicos con `uuid` y crear preguntas de prueba en `setUpClass`. | Asegura reproducibilidad y elimina dependencia de datos preexistentes. | Se incrementa la complejidad de los tests, pero se gana estabilidad. |
+## 📊 Resultados de Pruebas y Análisis
+
+### HU 1: Filtro por Curso en Ensayos 
+
+**Tests Ejecutados:**
+- `test_crear_ensayo_curso_inexistente` → **PASS** 
+- `test_listar_ensayos_por_curso` → **PASS**
+
+**Resultado:** 
+Ambos tests pasaron exitosamente, demostrando que:
+-  El sistema rechaza correctamente ensayos para cursos inexistentes (retorna error 400)
+-  El sistema filtra adecuadamente los ensayos por `curso_id`
+-  Los alumnos solo visualizan ensayos asignados a su curso
+
+**Decisión de Iteración:**
+ **NO SE REQUIEREN MODIFICACIONES** - La HU está completamente implementada y validada según los criterios de aceptación.
+
+---
+
+###  HU 2: Estudio Libre por Etiquetas 
+
+**Tests Ejecutados:**
+- `test_banco_por_asignatura_valida` → **PASS**
+- `test_banco_asignatura_inexistente` → **PASS**
+
+**Resultado:**
+Todos los tests pasaron correctamente, confirmando que:
+-  El banco filtra preguntas correctamente por asignatura
+- Retorna únicamente preguntas de la asignatura solicitada
+-  Maneja elegantemente asignaturas sin preguntas disponibles (retorna array vacío)
+
+**Decisión de Iteración:**
+ **NO SE REQUIEREN MODIFICACIONES** - La funcionalidad base de etiquetas por asignatura está completamente validada.
+
+---
