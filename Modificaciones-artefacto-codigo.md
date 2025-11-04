@@ -26,4 +26,5 @@ Para finalizar tenemos el concern 3 (Escalabilidad de resultados) donde logramos
 * El frontend ahora solo pide y muestra los resultados ya calculados por el servidor, en lugar de calcularlos.
 -----
 ##Modificaciones HU
+
 para ambas HU se actualizaron las ISSUES 7 y 8 a la version B donde se agrega criterios de aceptación
