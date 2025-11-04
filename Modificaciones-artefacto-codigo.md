@@ -27,4 +27,4 @@ Para finalizar tenemos el concern 3 (Escalabilidad de resultados) donde logramos
 -----
 ## Modificaciones HU
 
-para ambas HU se actualizaron las ISSUES 7 y 8 a la version B donde se agrega criterios de aceptación
+para ambas HU se actualizaron las 7 y 8 a la version B donde se agrega criterios de aceptación ya que los casos de prueba cumplieron con exito
