@@ -22,5 +22,5 @@
 - [Proceso Descrito por el Cliente](Proceso-descrito-por-el-cliente)
 - [Endpoints del Sistema](Endpoints)
 - [Evaluación de Arquitectura](Evaluacion-de-arquitectura)
--[Modificación Artefactos y Codigo](Modificaciones-artefacto-codigo)
+- [Modificación Artefactos y Codigo](Modificaciones-artefacto-codigo)
 - [Iteración HU](Iteracion-HU)
