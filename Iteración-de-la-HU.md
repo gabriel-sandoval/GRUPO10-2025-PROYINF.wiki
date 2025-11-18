@@ -1,8 +1,0 @@
-## Rationale de modificaciones en Hito 4
-
-| HU | Problema detectado en pruebas | Modificación realizada | Rationale  | Trade‑offs |
-|----|-------------------------------|-------------------------|----------------------------|------------|
-| **HU 1 – Estudiante practica con preguntas específicas** | La ruta `/api/preguntas/banco/` sin parámetro devolvía 404 en vez de 400. | Se decidió aceptar 404 como comportamiento válido y documentarlo. | Mantener 404 es consistente con Express, evita lógica adicional y simplifica el diseño. | Se pierde un mensaje más explícito (400 “Asignatura requerida”), pero se gana coherencia con el framework. |
-| **HU 1 – Estudiante practica con preguntas específicas** | Para asignaturas inexistentes devolvía lista vacía (200). | Se mantuvo este comportamiento y se documentó. | Entregar lista vacía evita errores innecesarios y mantiene la disponibilidad. | Puede ser menos claro para el usuario final, pero asegura que la API nunca falle. |
-| **HU 2 – Profesor restringe ensayos a su curso** | `POST /api/ensayos` devolvía 500 cuando las preguntas no existían. | Se agregó validación previa de existencia de curso y preguntas antes de insertar. | Mejora la disponibilidad al evitar errores internos y la usabilidad al entregar mensajes claros. | Se agrega una consulta extra a la BD, aumentando levemente el tiempo de respuesta. |
-| **HU 2 – Profesor restringe ensayos a su curso** | Dependencia de IDs fijos en pruebas (curso=1, preguntas=[1,2]) generaba fallos intermitentes. | Se modificaron las pruebas para generar datos únicos con `uuid` y crear preguntas de prueba en `setUpClass`. | Asegura reproducibilidad y elimina dependencia de datos preexistentes. | Se incrementa la complejidad de los tests, pero se gana estabilidad. |
