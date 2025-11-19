@@ -24,6 +24,7 @@ En este planning poker utilizamos una escala del 1 al 32 solo utilizando potenci
 | 010  | % acierto por pregunta           | 4         | 8            | Alto          | **Esfuerzo Alto**: Análisis estadístico. **Complejidad Media**: Procesamiento y visualización de datos **Riesgo Moderado**: es necesario crear una nueva vista para mostrar estos resultados|
 | 011B | Sync Google Classroom            | 5         | 16           | Alto            | **esfuerzo Severo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alto Riesgo**: Dependencia de externos |
 
+**Cambio de escala**: Elegimos la escala de potencia de 2 porque consideramos que representa en mayor medida los saltos de esfuerzo y tiempo al crecer lentamente al inicio y luego dar saltos de puntaje de mayor cantidad.
 **Justificación del cambio**:
 **HU 007: Cambio: 3 SP → 1 SP**
 
