@@ -1,7 +1,7 @@
 
 ## Introducción
 
-En este planning poker utilizamos una escala del 1 al 13 solo utilizando números impares para estimar la complejidad de las historias de usuario. Es fundamental entender que la dificultad técnica NO determina la prioridad. La priorización se basa en el valor para el usuario y el impacto en el producto, no en la complejidad de implementación.
+En este planning poker utilizamos una escala del 1 al 32 solo utilizando potencias de 2 para estimar la complejidad de las historias de usuario. Es fundamental entender que la dificultad técnica NO determina la prioridad. La priorización se basa en el valor para el usuario y el impacto en el producto, no en la complejidad de implementación.
 
 ## Matriz de Story Points Utilizada
 
@@ -19,10 +19,10 @@ En este planning poker utilizamos una escala del 1 al 13 solo utilizando número
 | HU   | Descripción                       | Prioridad | Story Points | Valor Usuario | Justificación Técnica |
 |------|-----------------------------------|-----------|--------------|---------------|----------------------|
 | 008  | Práctica con preguntas libres     | 1         | 8           | Muy Alto       | **Alto Esfuerzo**: Dado que es un nuevo modulo que agrega **Media complejidad**: Lógica de selección pero tenemos conocimiento del tema ya que fue trabajado en la resolución de ensayos **Riesgo Moderado**: Diseño de experiencia y que cumpla con su función |
-| 007  | Ensayos por clase específica     | 2         | 1            | Muy Alto       | **Esfuerzo Minimo**, **Baja complejidad**: CRUD de asignaciones. **Riesgo Ninguno**: Dado que tiene un patrón conocido y el mal uso de esta no afectara a ningún otra área del proyecto |
-| 009  | Historial de resultados          | 3         | 32            | Alto          | **Esfuerzo Máximo**: Se debe a la necesidad de conectar con una API externa que no tenemos dominio respecto a eso y la necesidad de conectar todos los datos para armar estadisticas y resultados  **Complejidad muy alta**: Visualización de datos temporales  **Riesgo Elevado** el dominio,la implementación de una api externa y el calculo estadistico podría causar errores de arrastre |
-| 010  | % acierto por pregunta           | 4         | 16            | Alto          | **Esfuerzo severo**: Análisis estadístico. **Complejidad alta**: Procesamiento y visualización de datos **Riesgo alto**: es necesario crear una nueva vista para mostrar estos resultados|
-| 011B | Sync Google Classroom            | 5         | 16           | Alto            | **Máximo esfuerzo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alto Riesgo**: Dependencia de externos |
+| 007  | Ensayos por clase específica     | 2         | 2            | Muy Alto       | **Esfuerzo Leve**, **complejidad simple **: CRUD de asignaciones. **Riesgo muy bajo**: Dado que tiene un patrón conocido y el mal uso de esta no afectara a ningún otra área del proyecto |
+| 009  | Historial de resultados          | 3         | 16           | Alto          | **Esfuerzo Severo**: Se debe a la necesidad de conectar con una API externa que no tenemos dominio respecto a eso y la necesidad de conectar todos los datos para armar estadisticas y resultados  **Complejidad alta**: Visualización de datos temporales  **Riesgo ALto** el dominio,la implementación de una api externa y el calculo estadistico podría causar errores de arrastre |
+| 010  | % acierto por pregunta           | 4         | 8            | Alto          | **Esfuerzo Alto**: Análisis estadístico. **Complejidad Media**: Procesamiento y visualización de datos **Riesgo Moderado**: es necesario crear una nueva vista para mostrar estos resultados|
+| 011B | Sync Google Classroom            | 5         | 16           | Alto            | **esfuerzo Severo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alto Riesgo**: Dependencia de externos |
 
 
 
