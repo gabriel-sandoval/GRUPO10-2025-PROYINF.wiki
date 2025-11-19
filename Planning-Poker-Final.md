@@ -27,54 +27,18 @@ En este planning poker utilizamos una escala del 1 al 32 solo utilizando potenci
 **Justificación del cambio**:
 **HU 007: Cambio: 3 SP → 1 SP**
 
-Experiencia ganada: En Hito 2 sobreestimamos la complejidad del CRUD de asignaciones
-
-Patrones establecidos: El desarrollo de Hitos posteriores demostró que este tipo de funcionalidad sigue patrones repetitivos ya dominados
-
-Riesgo reevaluado: De "baja incertidumbre" a "ningún riesgo" confirmado por implementaciones similares exitosas
-
-Esfuerzo real: Comprobamos que requiere horas en lugar de días completos
+En el Hito 2 sobreestimamos la complejidad del CRUD de asignaciones, además el desarrollo de Hitos posteriores demostró que este tipo de funcionalidad sigue patrones ya dominados, Comprobamos que requiere horas en lugar de 1 día completo
 
 **HU 008: Cambio: 13 SP → 8 SP **
-
-Componentes reutilizables: Descubrimos que podemos reutilizar lógica de selección de preguntas de los ensayos existentes
-
-Menor incertidumbre: La experiencia en UI/UX nos permite reducir la incertidumbre de "alta" a "moderada"
-
-Esfuerzo recalibrado: De "máximo esfuerzo" a "alto esfuerzo" basado en módulos similares implementados
-
-Arquitectura consolidada: El conocimiento ganado del sistema permite desarrollo más eficiente
+Descubrimos que podemos reutilizar lógica de selección de preguntas de los ensayos existentes reduciendo la dificultad, tiempo necesario y riesgo de implementarlo
 
 **HU 009: Cambio: 5 SP → 32 SP**
-
-Nuevos requerimientos: Se identificó la necesidad de integración con API externa no considerada inicialmente
-
-Complejidad subestimada: En Hito 2 no contemplamos la creación de gráficos ni procesamiento estadístico complejo
-
-Riesgo reevaluado: De "complejidad media" a "complejidad muy alta" al considerar las tres capas técnicas (API externa + historial interno + visualización)
-
-Esfuerzo realineado: De "moderado" a "máximo" esfuerzo basado en el alcance expandido
+Se identificó que la necesidad de integración con API externa agrega gran dificultad al ser algo nuevo para nuestro proyecto, en el hito 2 también consideramos que generar gráficos era algo sencillo y es un proceso que aun no dominamos, el riesgo  fue reevaluado: De "complejidad media" a "complejidad muy alta" al considerar las tres capas técnicas (API externa + historial interno + crear graficos. 
 
 **HU 010:Cambio: 8 SP → 8 SP**
-
-Precisión inicial: La estimación original de "esfuerzo severo" se mantiene válida
-
-Complejidad confirmada: El análisis estadístico sigue siendo de complejidad media-alta
-
-Riesgo recalibrado: Cambio de "incertidumbre" a "riesgo moderado" manteniendo el mismo nivel
-
-Esfuerzo consistente: Ambas escalas coinciden en la magnitud del trabajo requerido
+las escalas aquí coinciden en el tiempo,esfuerzo,complejidad y riesgo
 
 **HU 011B:Cambio: 13 SP → 16 SP**
-
-Justificación del cambio:
-
-Experiencia con APIs: Implementaciones posteriores demostraron que las integraciones externas son más complejas de lo inicialmente estimado
-
-Riesgo mejor evaluado: La dependencia de externos presenta mayor riesgo que la "incertidumbre alta" original
-
-Esfuerzo ajustado: De "máximo esfuerzo" en Fibonacci a "esfuerzo severo" en potencias de 2, reflejando mejor la carga real
-
-Lecciones aprendidas: Problemas de autenticación OAuth en otros módulos justifican el aumento
+También se debe el cambio a que la aplicación de api externas es un area que no es dominada por nosotros por tanto aumenta complejidad , riesgo y esfuerzo de hacerlo
 
 
