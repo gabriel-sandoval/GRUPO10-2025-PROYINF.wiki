@@ -5,7 +5,7 @@ En este planning poker utilizamos una escala del 1 al 13 solo utilizando número
 
 ## Matriz de Story Points Utilizada
 
-| Story Point | Esfuerzo Requerido  | Tiempo Estimado | Complejidad         | Incertidumbre |
+| Story Point | Esfuerzo Requerido  | Tiempo Estimado | Complejidad         | Riesgo        |
 |-------------|---------------------|-----------------|---------------------|---------------|
 | 1           | Esfuerzo mínimo     | Horas           | muy simple          | Ninguno       |
 | 2           | Esfuerzo leve       | 1 día           | simple              | Muy Bajo      |
