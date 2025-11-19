@@ -22,8 +22,6 @@ Con una carga mayor, el sistema mantiene tiempos de respuesta entre **350 ms y 4
 La variabilidad aumenta respecto a las pruebas anteriores, con rangos más amplios entre **450 ms y 650 ms**, y un máximo cercano a **870 ms**, el valor más alto registrado. A pesar de ello, el promedio sigue dentro del criterio aceptado.  
 El sistema comienza a acercarse a su umbral de capacidad, lo cual sugiere que cargas superiores podrían generar saturación o incumplimiento del tiempo objetivo.
 
----
-
 # Conclusión General
 
 Las pruebas muestran que el sistema mantiene un tiempo de respuesta adecuado frente a cargas de hasta 700 usuarios concurrentes, cumpliendo con el criterio definido. Sin embargo, se observa una tendencia creciente en la latencia conforme aumenta la cantidad de usuarios.
