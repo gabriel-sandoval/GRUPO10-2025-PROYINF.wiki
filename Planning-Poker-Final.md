@@ -20,8 +20,8 @@ En este planning poker utilizamos una escala del 1 al 13 solo utilizando número
 |------|-----------------------------------|-----------|--------------|---------------|----------------------|
 | 008  | Práctica con preguntas libres     | 1         | 8           | Muy Alto       | **Máximo esfuerzo**: Dado que es un módulo completo de práctica. **Alta complejidad**: Lógica de selección, temporizador, UI. **Alta incertidumbre**: Diseño de experiencia |
 | 007  | Ensayos por clase específica     | 2         | 1            | Muy Alto       | **Esfuerzo leve**, **Baja complejidad**: CRUD de asignaciones. **Baja incertidumbre**: Dado que tiene un patrón conocido |
-| 009  | Historial de resultados          | 3         | 32            | Alto          | **Esfuerzo moderado**: Consultas históricas + gráficos. **Complejidad media**: Visualización de datos temporales |
-| 010  | % acierto por pregunta           | 4         | 8            | Alto          | **Esfuerzo severo**: Análisis estadístico. **Complejidad media-alta**: Procesamiento y visualización de datos |
+| 009  | Historial de resultados          | 3         | 32            | Alto          | **Esfuerzo Máximo**: Se debe a la necesidad de conectar con una API externa que no tenemos dominio respecto a eso y la necesidad de conectar todos los datos para armar estadisticas y resultados  **Complejidad media**: Visualización de datos temporales |
+| 010  | % acierto por pregunta           | 4         | 16            | Alto          | **Esfuerzo severo**: Análisis estadístico. **Complejidad media-alta**: Procesamiento y visualización de datos |
 | 011B | Sync Google Classroom            | 5         | 16           | Medio            | **Máximo esfuerzo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alta incertidumbre**: Dependencia de externos |
 
 
