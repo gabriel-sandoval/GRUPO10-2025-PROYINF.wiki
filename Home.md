@@ -24,3 +24,4 @@
 - [Evaluación de Arquitectura](Evaluacion-de-arquitectura)
 - [Modificación Artefactos y Codigo](Modificaciones-artefacto-codigo)
 - [Iteración HU](Iteracion-HU)
+- [Nuevo Planning Poker](Planning-Poker-Final)
