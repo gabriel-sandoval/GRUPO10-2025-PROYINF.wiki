@@ -7,8 +7,6 @@ El endpoint evaluado corresponde a: **GET /api/resultados/parcial/1/1**
 Los gráficos de cada prueba se encuentran en la carpeta **`loadtests/`**.  
 Todas las pruebas se ejecutaron durante 100 segundos y comparten el mismo criterio de aceptación que es un Tiempo de respuesta < 1 segundo
 
----
-
 # Resultados de las Pruebas
 
 ## Prueba 1 — 250 usuarios
