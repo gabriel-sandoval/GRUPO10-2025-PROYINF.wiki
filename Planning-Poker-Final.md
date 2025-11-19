@@ -29,16 +29,16 @@ En este planning poker utilizamos una escala del 1 al 32 solo utilizando potenci
 
 En el Hito 2 sobreestimamos la complejidad del CRUD de asignaciones, además el desarrollo de Hitos posteriores demostró que este tipo de funcionalidad sigue patrones ya dominados, Comprobamos que requiere horas en lugar de 1 día completo
 
-**HU 008: Cambio: 13 SP → 8 SP **
+**HU 008: Cambio: 13 SP → 8 SP**
 Descubrimos que podemos reutilizar lógica de selección de preguntas de los ensayos existentes reduciendo la dificultad, tiempo necesario y riesgo de implementarlo
 
 **HU 009: Cambio: 5 SP → 32 SP**
-Se identificó que la necesidad de integración con API externa agrega gran dificultad al ser algo nuevo para nuestro proyecto, en el hito 2 también consideramos que generar gráficos era algo sencillo y es un proceso que aun no dominamos, el riesgo  fue reevaluado: De "complejidad media" a "complejidad muy alta" al considerar las tres capas técnicas (API externa + historial interno + crear graficos. 
+Se identificó que la necesidad de integración con API externa agrega gran dificultad al ser algo nuevo para nuestro proyecto, en el hito 2 también consideramos que generar gráficos era algo sencillo y es un proceso que aun no dominamos, el riesgo  fue reevaluado: De "complejidad media" a "complejidad muy alta" al considerar las tres capas técnicas (API externa + historial interno + crear gráficos. 
 
 **HU 010:Cambio: 8 SP → 8 SP**
 las escalas aquí coinciden en el tiempo,esfuerzo,complejidad y riesgo
 
 **HU 011B:Cambio: 13 SP → 16 SP**
-También se debe el cambio a que la aplicación de api externas es un area que no es dominada por nosotros por tanto aumenta complejidad , riesgo y esfuerzo de hacerlo
+También se debe el cambio a que la aplicación de api externas es un área que no es dominada por nosotros por tanto aumenta complejidad , riesgo y esfuerzo de hacerlo
 
 
