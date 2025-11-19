@@ -19,41 +19,62 @@ En este planning poker utilizamos una escala del 1 al 32 solo utilizando potenci
 | HU   | Descripción                       | Prioridad | Story Points | Valor Usuario | Justificación Técnica |
 |------|-----------------------------------|-----------|--------------|---------------|----------------------|
 | 008  | Práctica con preguntas libres     | 1         | 8           | Muy Alto       | **Alto Esfuerzo**: Dado que es un nuevo modulo que agrega **Media complejidad**: Lógica de selección pero tenemos conocimiento del tema ya que fue trabajado en la resolución de ensayos **Riesgo Moderado**: Diseño de experiencia y que cumpla con su función |
-| 007  | Ensayos por clase específica     | 2         | 2            | Muy Alto       | **Esfuerzo Leve**, **complejidad simple **: CRUD de asignaciones. **Riesgo muy bajo**: Dado que tiene un patrón conocido y el mal uso de esta no afectara a ningún otra área del proyecto |
+| 007  | Ensayos por clase específica     | 2         | 1            | Muy Alto       | **Esfuerzo Minimo**, **complejidad muy simple **: CRUD de asignaciones. **Riesgo Ninguno**: Dado que tiene un patrón conocido y el mal uso de esta no afectara a ningún otra área del proyecto |
 | 009  | Historial de resultados          | 3         | 32           | Alto          | **Esfuerzo Maximo**: Se debe a la necesidad de conectar con una API externa que no tenemos dominio respecto a eso y la necesidad de conectar todos los datos para armar estadisticas y resultados  **Complejidad muy alta**: Visualización de datos temporales y creación de graficos  **Riesgo muy ALto** el dominio,la implementación de una api externa y el calculo estadistico podría causar errores de arrastre |
 | 010  | % acierto por pregunta           | 4         | 8            | Alto          | **Esfuerzo Alto**: Análisis estadístico. **Complejidad Media**: Procesamiento y visualización de datos **Riesgo Moderado**: es necesario crear una nueva vista para mostrar estos resultados|
 | 011B | Sync Google Classroom            | 5         | 16           | Alto            | **esfuerzo Severo**: API externa. **Alta complejidad**: Autentificación, sincronización. **Alto Riesgo**: Dependencia de externos |
 
+**Justificación del cambio**:
+**HU 007: Cambio: 3 SP → 1 SP**
 
+Experiencia ganada: En Hito 2 sobreestimamos la complejidad del CRUD de asignaciones
 
-## Explicación de la Priorización
-**¿Por qué HU_008 es la más prioritaria?**
+Patrones establecidos: El desarrollo de Hitos posteriores demostró que este tipo de funcionalidad sigue patrones repetitivos ya dominados
 
-VALOR: Es la funcionalidad más valiosa para los estudiantes, permitiendo práctica flexible sin tiempo completo.
+Riesgo reevaluado: De "baja incertidumbre" a "ningún riesgo" confirmado por implementaciones similares exitosas
 
-DIFERENCIACIÓN: Característica única que distingue la plataforma de competidores
+Esfuerzo real: Comprobamos que requiere horas en lugar de días completos
 
-IMPACTO DIRECTO: Resuelve necesidad inmediata de estudio eficiente
+**HU 008: Cambio: 13 SP → 8 SP **
 
-**¿Por qué HU_007 es segunda prioridad?**
+Componentes reutilizables: Descubrimos que podemos reutilizar lógica de selección de preguntas de los ensayos existentes
 
-ES CRÍTICA PARA PROFESORES: Sin esta funcionalidad, los profesores no pueden gestionar clases efectivamente
+Menor incertidumbre: La experiencia en UI/UX nos permite reducir la incertidumbre de "alta" a "moderada"
 
-POCO TRABAJO, MUCHO BENEFICIO: Máximo valor por mínimo esfuerzo (solo 3 puntos)
+Esfuerzo recalibrado: De "máximo esfuerzo" a "alto esfuerzo" basado en módulos similares implementados
 
-FUNDAMENTAL: Base necesaria para otras funcionalidades de gestión
+Arquitectura consolidada: El conocimiento ganado del sistema permite desarrollo más eficiente
 
-**Relación Prioridad vs. Dificultad:**
-Observamos claramente que no hay correlación entre prioridad y dificultad:
+**HU 009: Cambio: 5 SP → 32 SP**
 
-HU_008: Prioridad 1 - Dificultad 13 (máxima)
+Nuevos requerimientos: Se identificó la necesidad de integración con API externa no considerada inicialmente
 
-HU_007: Prioridad 2 - Dificultad 3 (mínima)
+Complejidad subestimada: En Hito 2 no contemplamos la creación de gráficos ni procesamiento estadístico complejo
 
-HU_011B: Prioridad 5 - Dificultad 13 (máxima)
+Riesgo reevaluado: De "complejidad media" a "complejidad muy alta" al considerar las tres capas técnicas (API externa + historial interno + visualización)
 
+Esfuerzo realineado: De "moderado" a "máximo" esfuerzo basado en el alcance expandido
 
-## Conclusión
-En la priorización, nos guiamos por la estrategia de producto, más allá de los aspectos técnicos. Se priorizan funcionalidades que entreguen valor inmediato a usuarios clave (estudiantes y profesores), aunque impliquen mayor complejidad de desarrollo. Este MVP (Minimum Viable Product) debe incluir HU_008 y HU_007 para esta entrega, dejando HU_011B para iteraciones futuras por su alta complejidad y menor valor relativo.
+**HU 010:Cambio: 8 SP → 8 SP**
+
+Precisión inicial: La estimación original de "esfuerzo severo" se mantiene válida
+
+Complejidad confirmada: El análisis estadístico sigue siendo de complejidad media-alta
+
+Riesgo recalibrado: Cambio de "incertidumbre" a "riesgo moderado" manteniendo el mismo nivel
+
+Esfuerzo consistente: Ambas escalas coinciden en la magnitud del trabajo requerido
+
+**HU 011B:Cambio: 13 SP → 16 SP**
+
+Justificación del cambio:
+
+Experiencia con APIs: Implementaciones posteriores demostraron que las integraciones externas son más complejas de lo inicialmente estimado
+
+Riesgo mejor evaluado: La dependencia de externos presenta mayor riesgo que la "incertidumbre alta" original
+
+Esfuerzo ajustado: De "máximo esfuerzo" en Fibonacci a "esfuerzo severo" en potencias de 2, reflejando mejor la carga real
+
+Lecciones aprendidas: Problemas de autenticación OAuth en otros módulos justifican el aumento
 
 
