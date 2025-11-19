@@ -4,7 +4,6 @@ Se diseno un plan de prueba de carga en cuanto a la cantidad de usuarios que rin
 
 ### Prueba 1 - 250 usuarios
 **Duracion:** 100 segundos
-
 **Criterio de aceptacion:**
 * Tiempo promedio < 1 segundo
 * Porcentaje de error < 5%
